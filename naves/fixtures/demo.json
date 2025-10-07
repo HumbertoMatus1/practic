@@ -1,0 +1,20 @@
+[
+    {"model": "naves.armador", "pk": 1, "fields": {"nombre":"Mar Azul Ltda","rut":"76.123.456-7","email":"contacto@marazul.cl"}},
+    {"model": "naves.armador", "pk": 2, "fields": {"nombre":"Nautilus SpA","rut":"77.987.654-3","email":"info@nautilus.cl"}},
+    {"model": "naves.armador", "pk": 3, "fields": {"nombre":"Puerto Sur S.A.","rut":"80.111.222-3","email":"gerencia@puertosur.cl"}},
+    
+    {"model": "naves.nave", "pk": 1, "fields": {"matricula":"LM001","nombre":"Luna","tipo":"LM","eslora_m":"7.50","anio":2012,"armador":1,"activa":true}},
+    {"model": "naves.nave", "pk": 2, "fields": {"matricula":"YT101","nombre":"Coral","tipo":"YT","eslora_m":"12.00","anio":2018,"armador":2,"activa":true}},
+    {"model": "naves.nave", "pk": 3, "fields": {"matricula":"PM005","nombre":"Fénix","tipo":"PM","eslora_m":"15.20","anio":2005,"armador":1,"activa":false}},
+    {"model": "naves.nave", "pk": 4, "fields": {"matricula":"OT333","nombre":"Titán","tipo":"OT","eslora_m":"25.80","anio":2021,"armador":3,"activa":true}},
+    {"model": "naves.nave", "pk": 5, "fields": {"matricula":"LM002","nombre":"Estrella","tipo":"LM","eslora_m":"8.10","anio":2015,"armador":2,"activa":true}},
+    
+    {"model": "naves.certificado", "pk": 1, "fields": {"nave":1,"tipo":"Seguridad","fecha_emision":"2025-01-10","fecha_vencimiento":"2026-01-10"}},
+    {"model": "naves.certificado", "pk": 2, "fields": {"nave":2,"tipo":"Homologación","fecha_emision":"2024-07-01","fecha_vencimiento":"2025-07-01"}},
+    {"model": "naves.certificado", "pk": 3, "fields": {"nave":1,"tipo":"Navegabilidad","fecha_emision":"2024-05-20","fecha_vencimiento":"2025-05-20"}},
+    {"model": "naves.certificado", "pk": 4, "fields": {"nave":3,"tipo":"Radio","fecha_emision":"2020-03-01","fecha_vencimiento":"2022-03-01"}},
+    {"model": "naves.certificado", "pk": 5, "fields": {"nave":4,"tipo":"Seguro","fecha_emision":"2025-03-15","fecha_vencimiento":"2026-03-15"}},
+    {"model": "naves.certificado", "pk": 6, "fields": {"nave":4,"tipo":"Tripulación","fecha_emision":"2023-11-01","fecha_vencimiento":"2024-11-01"}},
+    {"model": "naves.certificado", "pk": 7, "fields": {"nave":5,"tipo":"Inspección","fecha_emision":"2024-01-01","fecha_vencimiento":"2025-01-01"}},
+    {"model": "naves.certificado", "pk": 8, "fields": {"nave":5,"tipo":"Pesca","fecha_emision":"2025-06-10","fecha_vencimiento":"2026-06-10"}}
+]
